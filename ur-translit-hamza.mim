@@ -1,0 +1,102 @@
+(input-method ur ur-translit-hamza)
+(description "urdu keyboard layout for me c:")
+(title "ع")
+(map
+ (generic
+  ;; === Breaker key ===
+  ("`" "")
+  (" " " ")
+
+  ;; === Numbers (Arabic-Indic) ===
+  ("1" "١")
+  ("2" "٢")
+  ("3" "٣")
+  ("4" "٤")
+  ("5" "٥")
+  ("6" "٦")
+  ("7" "٧")
+  ("8" "٨")
+  ("9" "٩")
+  ("0" "٠")
+
+  ("a" "ا")
+  ("b" "ب")
+  ("p" "پ")
+  ("t" "ت")
+  ("T" "ٹ")
+  ("c" "ث")
+  ("j" "ج")
+  ("ch" "چ")
+  ("H" "ح")
+  ("x" "خ")
+  ("d" "د")
+  ("D" "ڈ")
+  ("dh" "ذ")
+  ("r" "ر")
+  ("R" "ڑ")  
+  ("z" "ز")
+  ("zh" "ژ")
+  ("s" "س")
+  ("sh" "ش")
+  ("S" "ص")
+  (".D" "ض")
+  (".T" "ط")
+  ("Z" "ظ")
+  (".3" "ع")
+  ("G" "غ")
+  ("f" "ف")
+  ("q" "ق")
+  ("k" "ک")
+  ("g" "گ")
+  ("l" "ل")
+  ("m" "م")
+  ("n" "ن")
+  ("N" "ں")
+  ("h" "ہ")
+  (".h" "ۃ")
+  ("hh" "ھ")     ; do-chashmi he
+  ("w" "و")
+  ("u" "و")
+  ("o" "و")
+  ("v" "و")
+  ("y" "ی")      ; choti ye
+  ("i" "ی")      ; choti ye
+  ("e" "ے")      ; bari ye
+
+  ;; === Hamza variants ===
+  ("aa" "آ")     ; alif madda
+  ("A" "أ")      ; hamza on alif
+  ("I" "إ")     ; hamza under alif
+  (".2" "ء")      ; hamza alone
+  ("W" "ؤ")      ; hamza on waw
+  ("Y" "ئ")      ; hamza on ya
+
+  ;; === Harakat ===
+  (";" "َ")      ; fatha
+  ("'" "ِ")      ; kasra
+  ("#" "ُ")      ; damma
+  ("[" "ْ")      ; sukun
+  ("]" "ّ")      ; shadda
+  ("-" "ـ")      ; tatwil
+
+  ;; === Punctuation ===
+  ("?" "؟")
+  ("," "،")
+  ("." "۔")      ; Urdu full stop (if you want it)
+  ("<<" "«")     ; opening guillemet
+  (">>" "»")     ; closing guillemet
+
+  ;; === Utility ===
+  ("ZJ" "‍")     ; zero width joiner
+  ("ZN" "‌")     ; zero width non-joiner
+  ("LR" "‎")     ; left to right mark
+  ("RL" "‏")     ; right to left mark
+))
+(state
+ (init
+  (generic)))
+
+;;
+;; Local Variables:
+;; mode: lisp
+;; End:
